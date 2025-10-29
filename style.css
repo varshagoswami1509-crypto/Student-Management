@@ -1,0 +1,27 @@
+body{
+    background-color: rgb(183, 0, 255);
+}
+h2{
+    color: blue;
+    
+
+}
+h1{
+    text-align: center;
+}
+html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background-image: linear-gradient(180deg, rgba(6,21,40,0.45), rgba(6,21,40,0.45)), var(--bg-image);
+      background-size: cover;
+      background-position: center;
+      color:var(--accent);
+      padding:40px 24px;
+    }
+    footer{
+        text-align: center;
+        color: rgb(43, 226, 153);
+        margin: 20px;
+        padding: 30px;
+    }
